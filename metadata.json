@@ -1,0 +1,6 @@
+{
+  "name": "Digitale Anwesenheitsliste",
+  "description": "Ein präzises Berechnungs-Tool für die Fahrtkosten-Abrechnung und SEPA-XML-Generierung eines Frauenprojekts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

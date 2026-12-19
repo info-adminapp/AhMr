@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+::selection {
+  background-color: #fecaca;
+  color: #7f1d1d;
+}
+
+@media print {
+  body {
+    background-color: white !important;
+    background: white !important;
+    color: black !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
+  /* Hide interactive sidebars, tabs, and action buttons */
+  header,
+  section.lg\:col-span-7,
+  .print\:hidden,
+  button,
+  footer,
+  select,
+  .no-print,
+  #load-demo-btn {
+    display: none !important;
+  }
+  
+  /* Make result column fill the printable page width */
+  main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  
+  section.lg\:col-span-5 {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .bg-white {
+    background-color: white !important;
+  }
+
+  /* Force table headers to retain design colors in print */
+  thead tr {
+    background-color: #991b1b !important;
+    color: white !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  
+  /* Header format for physical print/PDF */
+  .print-only {
+    display: block !important;
+  }
+
+  .print-header {
+    display: block !important;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #334155;
+    padding-bottom: 12px;
+  }
+  
+  .print-footer {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 32px !important;
+    margin-top: 48px !important;
+    padding-top: 24px !important;
+    border-top: 1px solid #cbd5e1 !important;
+  }
+}
+
+/* Hide print-only components on standard display screens */
+.print-only {
+  display: none;
+}
